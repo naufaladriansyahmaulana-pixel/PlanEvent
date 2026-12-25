@@ -1,0 +1,152 @@
+@import 'tailwindcss';
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --color-warm-white: #FAF9F6;
+    --color-charcoal: #141414;
+    --color-border-subtle: #E5E5E0;
+    --color-vermilion: #FF4F17;
+    --color-vermilion-hover: #E03E0B;
+
+    /* Override blue, indigo, violet, and sky to Vermilion Editorial Orange */
+    --color-indigo-50: #FFF5F2;
+    --color-indigo-100: #FFEAE3;
+    --color-indigo-200: #FFD2C4;
+    --color-indigo-300: #FFA88F;
+    --color-indigo-400: #FF7B54;
+    --color-indigo-500: #FF4F17;
+    --color-indigo-600: #FF4F17;
+    --color-indigo-700: #E03E0B;
+    --color-indigo-800: #B83005;
+    --color-indigo-900: #7A2003;
+    --color-indigo-950: #421001;
+
+    --color-blue-50: #FFF5F2;
+    --color-blue-100: #FFEAE3;
+    --color-blue-200: #FFD2C4;
+    --color-blue-300: #FFA88F;
+    --color-blue-400: #FF7B54;
+    --color-blue-500: #FF4F17;
+    --color-blue-600: #FF4F17;
+    --color-blue-700: #E03E0B;
+    --color-blue-800: #B83005;
+    --color-blue-900: #7A2003;
+    --color-blue-950: #421001;
+
+    --color-sky-50: #FFF5F2;
+    --color-sky-100: #FFEAE3;
+    --color-sky-200: #FFD2C4;
+    --color-sky-300: #FFA88F;
+    --color-sky-400: #FF7B54;
+    --color-sky-500: #FF4F17;
+    --color-sky-600: #FF4F17;
+    --color-sky-700: #E03E0B;
+    --color-sky-800: #B83005;
+    --color-sky-900: #7A2003;
+
+    --color-violet-50: #FFF5F2;
+    --color-violet-100: #FFEAE3;
+    --color-violet-200: #FFD2C4;
+    --color-violet-300: #FFA88F;
+    --color-violet-400: #FF7B54;
+    --color-violet-500: #FF4F17;
+    --color-violet-600: #FF4F17;
+    --color-violet-700: #E03E0B;
+    --color-violet-800: #B83005;
+    --color-violet-900: #7A2003;
+    --color-violet-950: #421001;
+
+    --color-purple-50: #FFF5F2;
+    --color-purple-100: #FFEAE3;
+    --color-purple-200: #FFD2C4;
+    --color-purple-300: #FFA88F;
+    --color-purple-400: #FF7B54;
+    --color-purple-500: #FF4F17;
+    --color-purple-600: #FF4F17;
+    --color-purple-700: #E03E0B;
+    --color-purple-800: #B83005;
+    --color-purple-900: #7A2003;
+    --color-purple-950: #421001;
+    --color-violet-800: #B83005;
+    --color-violet-900: #7A2003;
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+/* Modern High-Contrast Editorial Reset (Soft Slate Background + Vermilion Orange Accent) */
+:root {
+    --bg-editorial: #F1F5F9;
+    --text-charcoal: #141414;
+    --border-subtle: #CBD5E1;
+    --vermilion: #FF4F17;
+    --vermilion-hover: #E03E0B;
+}
+
+@layer base {
+    body {
+        background-color: #F1F5F9;
+        color: #141414;
+    }
+}
+
+/* Primary CTA Button: Bright Vermilion Orange, no purple gradient, crisp shadow */
+.brand-btn-primary {
+    background: #FF4F17 !important;
+    color: #FFFFFF !important;
+    border: 1px solid transparent !important;
+    box-shadow: 0 1px 3px rgba(20, 20, 20, 0.08) !important;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.brand-btn-primary:hover {
+    background: #E03E0B !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(255, 79, 23, 0.25) !important;
+}
+
+/* Brand Highlight Text: Vermilion Orange instead of purple/indigo gradient */
+.brand-gradient-text {
+    background: none !important;
+    -webkit-background-clip: unset !important;
+    -webkit-text-fill-color: #FF4F17 !important;
+    color: #FF4F17 !important;
+}
+
+/* Neutral Editorial Cards and Panels */
+.glass-panel {
+    background: #FFFFFF !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border: 1px solid #E5E5E0 !important;
+    box-shadow: 0 1px 3px rgba(20, 20, 20, 0.04) !important;
+}
+
+.glass-badge {
+    background: #E2E8F0 !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border: 1px solid #CBD5E1 !important;
+}
+
+.glass-nav {
+    background: rgba(255, 255, 255, 0.96) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border-bottom: 1px solid #CBD5E1 !important;
+}
+
+.card-hover {
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.card-hover:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 16px -4px rgba(20, 20, 20, 0.08) !important;
+    border-color: #D4D4CE !important;
+}
